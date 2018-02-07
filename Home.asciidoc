@@ -1,1 +1,11 @@
-Welcome to the AutoamationLaraval wiki!
+Welcome to the AutoamationLaraval
+
+
+#install Jenkins
+#install laraval dusk
+
+
+Comments to Install
+
+#install Jenkins
+
